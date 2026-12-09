@@ -100,11 +100,6 @@ align="left"
 <br>
 <br>
 
-<details align="center">  
-  <summary>
-      <samp>
-    
-
 
   <br>
   <br>
