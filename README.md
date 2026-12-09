@@ -77,9 +77,6 @@ align="left"
 
 <br>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/kami_♡-black" />
-</div>
       
 <br>
 <br>
@@ -95,9 +92,7 @@ align="left"
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg">
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Bootstrap.svg">
 
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg">
- 
-  <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg">
+  
   <img width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg">
 
 </div>
@@ -108,19 +103,8 @@ align="left"
 <details align="center">  
   <summary>
       <samp>
-        <b>More Info</b>
-      </samp>
-  </summary>
-  
-<br>
+    
 
-##
 
-<br>
-
-<div align="center">
-  <samp>
-   
-  </samp>
   <br>
   <br>
