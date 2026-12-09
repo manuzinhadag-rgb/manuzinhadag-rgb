@@ -63,7 +63,7 @@ align="left"
 
 <div align="center">
   
-  <b>`プ ロ グ ラ マ`</b>
+  <b>`エマヌエル`</b>
   <samp>
       <br>
       Hi there! I'm <b>Emanuele Gomes</b>
